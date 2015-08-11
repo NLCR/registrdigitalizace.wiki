@@ -6,10 +6,6 @@
 
 **[Pracovní materiály](Napoveda)**
 
-
 **[Importní program](ImportniProgram)**
-
-
-**[Zápisy z porad](http://www.incad.cz/registrdigitalizace/)**
 
 **[Návody](navody)**
