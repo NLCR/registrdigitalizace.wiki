@@ -10,7 +10,7 @@ V současné době jsou implementovány následující operace.
 
   * **findRecords** - vrací seznam záznamů v požadovaném formátu. Standardně Marc XML.
     * vstup:
-      * **query** - dotaz omezující nalezené záznamy podle následujících kritérií: čísla ČNB, čárkového kódu, ISBN, ISSN, titulu, signatury, roku vydání nebo ročníku periodika. Je nutné zadat alespoň jedno kritérium.
+      * **query** - dotaz omezující nalezené záznamy podle následujících kritérií: čísla ČNB, čárkového kódu, ISBN, ISSN, POLE001, titulu, signatury, roku vydání nebo ročníku periodika. Je nutné zadat alespoň jedno kritérium.
       * **format** - formát popisu záznamu (Marc XML, MODS v3.3, MODS v 3.4, DC RDF). Standardně jsou data uložena ve formátu Marc XML. Parametr je nepovinný.
       * **maxResults** - limit pro počet vrácených záznamů. Parametr je nepovinný.
     * výstup je seznam nalezených záznamů složených z:
