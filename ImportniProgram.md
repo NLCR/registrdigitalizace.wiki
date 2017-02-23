@@ -61,6 +61,6 @@ Pro kontrolu importu si stáhneme soubor z pole Logy. Soubor otevřeme a přečt
 <blockquote><hr />
 <h2>Související odkazy:</h2></blockquote>
 
-<ul><li><a href='https://drive.google.com/file/d/0B1lpGtyBIZl0WkxCTXFuWW15Nms/view?usp=sharing'>Schema rozhodovacího procesu při importu záznamu</a>
+<ul><li><a href='https://drive.google.com/file/d/0B1lpGtyBIZl0WkxCTXFuWW15Nms/view'>Schema rozhodovacího procesu při importu záznamu</a>
 </li><li><a href='PopisLogSouboru.md'>Popis logovacího souboru</a>
 </li><li><a href='ImpotniProgramParsovaniXML.md'>Parsování XML</a>
