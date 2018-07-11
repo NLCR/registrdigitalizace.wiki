@@ -1,5 +1,5 @@
 # Registr Digitalizace CZ #
-Vyhledávání: http://registrdigitalizace.cz/rdcz/search.jsp
+Vyhledávání: http://registrdigitalizace.cz/rdcz/home
 
 Editační prostředí RELIEF: http://195.113.134.53:8107/nkp/digital/plaant
 
